@@ -1,15 +1,30 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        Scanner sc = new Scanner(System.in);
+        Person timofey = new Person("Timofey", 19);
+       /* timofey.setAge(sc.nextInt());
+        timofey.setName(sc.nextLine());*/
+        timofey.introduce();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        Book bethoven = new Book("Бетховен", "Роберт Тайн", 2007);
+
+        bethoven.getBookInfo();
+
+        Car audi = new Car("Audi", "RS7", 2025, 17000000);
+
+        audi.getCarDetails();
+
+        Student den = new Student("Den", 19, 3.7);
+
+        den.getStudentInfo();
+
+        Rectangle rectangle = new Rectangle(45.64, 235.523);
+
+        System.out.println("Площадь: " + rectangle.calculateArea());
+
+
+
+
     }
 }
